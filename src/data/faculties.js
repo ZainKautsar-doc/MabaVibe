@@ -13,11 +13,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kamu tipe orang yang langsung nyari akar masalah saat sesuatu error. Panggung megah, sound jernih, sampai sistem tiket digital—semua aman di tanganmu karena kamu suka membangun dan merancang solusi.',
     prospects: [
-      'Software Engineer',
-      'Civil Engineer',
-      'Data & System Analyst',
-      'Electrical & IoT Engineer',
-      'IT Project Manager',
+      {
+        title: 'Software Engineer',
+        description:
+          'Merancang, menulis kode, dan mengembangkan aplikasi HP, website, hingga sistem digital.',
+      },
+      {
+        title: 'Civil Engineer',
+        description:
+          'Merencanakan dan mengawasi pembangunan gedung, jalan raya, jembatan, dan infrastruktur kota.',
+      },
+      {
+        title: 'Data & System Analyst',
+        description:
+          'Mengolah data dan merancang sistem informasi agar operasional perusahaan makin cepat dan tepat.',
+      },
+      {
+        title: 'Electrical & IoT Engineer',
+        description:
+          'Mengembangkan sistem kelistrikan, otomasi, dan perangkat pintar (smart device) yang terhubung internet.',
+      },
+      {
+        title: 'IT Project Manager',
+        description:
+          'Memimpin tim teknologi, mengatur jadwal, dan memastikan proyek aplikasi atau sistem selesai tepat waktu.',
+      },
     ],
     prodis: [
       'Teknik Sipil (S1)',
@@ -49,11 +69,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kamu punya insting bisnis tajam dan rapi dalam mengatur angka. Buat kamu, acara keren itu nggak cukup cuma ramai—harus terukur, sponsor puas, dan uang kas aman terkendali!',
     prospects: [
-      'Financial Analyst',
-      'Auditor/Akuntan',
-      'Marketing Strategist',
-      'Entrepreneur',
-      'Analis Ekonomi & Perbankan',
+      {
+        title: 'Financial Analyst',
+        description:
+          'Menganalisis laporan keuangan, arus kas, dan peluang investasi untuk membantu keputusan bisnis.',
+      },
+      {
+        title: 'Auditor/Akuntan',
+        description:
+          'Mencatat, memeriksa, dan memastikan laporan keuangan perusahaan akurat serta sesuai aturan.',
+      },
+      {
+        title: 'Marketing Strategist',
+        description:
+          'Merancang strategi promosi, branding, dan kampanye agar produk dikenal luas dan laris di pasaran.',
+      },
+      {
+        title: 'Entrepreneur',
+        description:
+          'Membangun dan mengelola usaha sendiri dari nol, membaca peluang pasar, dan menciptakan lapangan kerja.',
+      },
+      {
+        title: 'Analis Ekonomi & Perbankan',
+        description:
+          'Mempelajari tren ekonomi, kredit, dan produk keuangan di bank atau lembaga keuangan.',
+      },
     ],
     prodis: [
       'Ekonomi Pembangunan (S1)',
@@ -85,11 +125,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kamu punya aura komunikatif, sabar, dan inspiratif. Saat orang lain bingung, kamu hadir menjelaskan dengan cara asyik sampai semuanya paham dan kembali bersemangat.',
     prospects: [
-      'Pendidik/Guru Profesional',
-      'EdTech Specialist',
-      'Corporate Trainer',
-      'Content Educator',
-      'Peneliti',
+      {
+        title: 'Pendidik/Guru Profesional',
+        description:
+          'Mengajar, membimbing, dan mengembangkan karakter serta potensi siswa di sekolah maupun lembaga belajar.',
+      },
+      {
+        title: 'EdTech Specialist',
+        description:
+          'Merancang aplikasi belajar, media interaktif, atau platform pendidikan berbasis teknologi digital.',
+      },
+      {
+        title: 'Corporate Trainer',
+        description:
+          'Melatih dan mengembangkan keterampilan karyawan di perusahaan agar kinerjanya makin profesional.',
+      },
+      {
+        title: 'Content Educator',
+        description:
+          'Membuat konten edukasi kreatif di media sosial, YouTube, atau buku agar belajar jadi seru dan mudah dipahami.',
+      },
+      {
+        title: 'Peneliti',
+        description:
+          'Mengkaji metode belajar, kurikulum, dan inovasi pendidikan untuk meningkatkan kualitas pembelajaran.',
+      },
     ],
     prodis: [
       'Pendidikan Masyarakat (S1)',
@@ -127,11 +187,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kepedulianmu tinggi banget pada kondisi fisik dan mental orang di sekitarmu. Kamu teliti soal kebersihan, nutrisi, dan keselamatan—karena bagimu kesehatan adalah kunci segalanya.',
     prospects: [
-      'Ahli Gizi (Nutritionist)',
-      'Praktisi Kesehatan Masyarakat',
-      'Spesialis K3',
-      'Konsultan Kesehatan',
-      'Peneliti',
+      {
+        title: 'Ahli Gizi (Nutritionist)',
+        description:
+          'Menyusun pola makan sehat, menghitung kebutuhan nutrisi, dan menangani masalah gizi di rumah sakit atau masyarakat.',
+      },
+      {
+        title: 'Praktisi Kesehatan Masyarakat',
+        description:
+          'Merancang program pencegahan penyakit, promosi hidup sehat, dan penanganan isu kesehatan masyarakat.',
+      },
+      {
+        title: 'Spesialis K3',
+        description:
+          'Menjaga Keselamatan dan Kesehatan Kerja (K3) di pabrik, proyek, atau kantor agar pekerja aman dari kecelakaan.',
+      },
+      {
+        title: 'Konsultan Kesehatan',
+        description:
+          'Memberikan pendampingan dan saran kesehatan bagi individu, komunitas, maupun instansi.',
+      },
+      {
+        title: 'Peneliti',
+        description:
+          'Meneliti pola penyakit, nutrisi, dan faktor lingkungan untuk menemukan solusi peningkatan kesehatan masyarakat.',
+      },
     ],
     prodis: ['Kesehatan Masyarakat (S1)', 'Gizi (S1)'],
     theme: {
@@ -158,11 +238,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kamu punya koneksi kuat dengan alam dan melihat potensi besar dari hasil bumi lokal. Mulai dari konsep acara ramah lingkungan sampai bisnis pangan modern, kamu tahu cara bikin bumi tetap lestari sekaligus bernilai tinggi.',
     prospects: [
-      'Agribusiness Manager',
-      'Agronomist',
-      'Quality Control Pangan',
-      'Konsultan Lingkungan',
-      'Agri-Tech Entrepreneur',
+      {
+        title: 'Agribusiness Manager',
+        description:
+          'Mengelola bisnis hasil pertanian dari hulu ke hilir, mulai dari produksi, pemasaran, hingga distribusi.',
+      },
+      {
+        title: 'Agronomist',
+        description:
+          'Ahli budidaya tanaman yang meneliti tanah, pupuk, dan teknik tanam agar hasil panen melimpah dan berkualitas.',
+      },
+      {
+        title: 'Quality Control Pangan',
+        description:
+          'Memeriksa mutu, keamanan, dan kelayakan produk makanan serta hasil pertanian sebelum sampai ke konsumen.',
+      },
+      {
+        title: 'Konsultan Lingkungan',
+        description:
+          'Memberi solusi pengelolaan lahan dan pertanian ramah lingkungan agar alam tetap lestari.',
+      },
+      {
+        title: 'Agri-Tech Entrepreneur',
+        description:
+          'Membangun bisnis pertanian modern dengan teknologi seperti hidroponik, smart farming, atau pemasaran digital.',
+      },
     ],
     prodis: ['Agroteknologi (S1)', 'Agribisnis (S1)'],
     theme: {
@@ -189,11 +289,31 @@ export const FACULTIES = {
     vibeDescription:
       'Kamu punya karisma alami untuk menjembatani berbagai kepentingan. Dari lobi bintang tamu, bikin pengumuman publik, sampai menggerakkan kolaborasi komunitas—suaramu bikin perubahan nyata.',
     prospects: [
-      'Analis Kebijakan Publik',
-      'Public Relations (PR)',
-      'Jurnalis/Media',
-      'Diplomat',
-      'Aktivis/NGO',
+      {
+        title: 'Analis Kebijakan Publik',
+        description:
+          'Mengkaji isu sosial dan merancang rekomendasi kebijakan pemerintah agar tepat sasaran bagi masyarakat.',
+      },
+      {
+        title: 'Public Relations (PR)',
+        description:
+          'Membangun citra positif, menjalin relasi media, dan mengelola komunikasi resmi suatu instansi atau brand.',
+      },
+      {
+        title: 'Jurnalis/Media',
+        description:
+          'Meliput peristiwa, mewawancarai narasumber, dan menyajikan berita akurat di media cetak, TV, atau digital.',
+      },
+      {
+        title: 'Diplomat',
+        description:
+          'Mewakili negara atau lembaga dalam negosiasi, kerja sama internasional, dan menjaga hubungan baik antarbangsa.',
+      },
+      {
+        title: 'Aktivis/NGO',
+        description:
+          'Menggerakkan program sosial, advokasi, dan pemberdayaan masyarakat melalui lembaga non-pemerintah.',
+      },
     ],
     prodis: ['Ilmu Politik (S1)'],
     theme: {
@@ -220,10 +340,26 @@ export const FACULTIES = {
     vibeDescription:
       'Prinsipmu kuat: sukses itu harus berjalan seiring dengan amanah, transparansi, dan manfaat bagi sesama. Kamu cocok banget jadi pemimpin muda di bidang ekonomi syariah dan industri halal masa depan.',
     prospects: [
-      'Praktisi Perbankan Syariah',
-      'Analis Keuangan Islam',
-      'Konsultan Bisnis Halal',
-      'Pengelola ZISWAF',
+      {
+        title: 'Praktisi Perbankan Syariah',
+        description:
+          'Mengelola layanan pembiayaan, tabungan, dan transaksi di bank atau lembaga keuangan berbasis prinsip syariah.',
+      },
+      {
+        title: 'Analis Keuangan Islam',
+        description:
+          'Menganalisis investasi, pasar modal, dan produk keuangan agar menguntungkan sekaligus sesuai aturan syariah.',
+      },
+      {
+        title: 'Konsultan Bisnis Halal',
+        description:
+          'Mendampingi UMKM dan perusahaan dalam sertifikasi halal, standar mutu, dan strategi bisnis halal.',
+      },
+      {
+        title: 'Pengelola ZISWAF',
+        description:
+          'Mengelola dan menyalurkan dana Zakat, Infak, Sedekah, dan Wakaf secara profesional dan transparan untuk umat.',
+      },
     ],
     prodis: ['Ekonomi Syariah (S1)', 'Manajemen Mutu Halal (S1)'],
     theme: {

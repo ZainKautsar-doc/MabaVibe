@@ -165,18 +165,34 @@ export default function ResultScreen({ playerName, gender, result, onRestart }) 
 
       {/* Prospek Kerja Utama */}
       <section className="rounded-3xl bg-slate-900/90 border border-white/15 p-5 mb-4">
-        <div className="flex items-center gap-2 mb-3">
-          <Briefcase className="w-4 h-4 text-amber-400" />
-          <h2 className="font-display text-base font-bold text-white">Prospek Kerja Utama</h2>
+        <div className="flex items-center justify-between gap-2 mb-3">
+          <div className="flex items-center gap-2">
+            <Briefcase className="w-4 h-4 text-amber-400" />
+            <h2 className="font-display text-base font-bold text-white">Prospek Kerja Utama</h2>
+          </div>
+          <span className="text-[11px] font-bold text-slate-400">
+            {faculty.prospects.length} Profesi
+          </span>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="space-y-2.5">
           {faculty.prospects.map((job) => (
-            <span
-              key={job}
-              className="px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-xs font-semibold text-slate-200"
+            <div
+              key={job.title}
+              className="rounded-2xl bg-white/[0.04] border border-white/10 px-3.5 py-3"
             >
-              {job}
-            </span>
+              <div className="flex items-center gap-2">
+                <span
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: faculty.theme.secondary }}
+                />
+                <h3 className="text-xs sm:text-sm font-bold text-white leading-snug">
+                  {job.title}
+                </h3>
+              </div>
+              <p className="mt-1 pl-4 text-[11px] sm:text-xs text-slate-300 leading-relaxed">
+                {job.description}
+              </p>
+            </div>
           ))}
         </div>
       </section>

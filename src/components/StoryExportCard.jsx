@@ -294,7 +294,7 @@ const StoryExportCard = forwardRef(function StoryExportCard(
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
             {faculty.prospects.map((job) => (
               <span
-                key={job}
+                key={job.title}
                 style={{
                   fontSize: 22,
                   fontWeight: 700,
@@ -305,7 +305,7 @@ const StoryExportCard = forwardRef(function StoryExportCard(
                   borderRadius: 16,
                 }}
               >
-                {job}
+                {job.title}
               </span>
             ))}
           </div>

@@ -18,7 +18,7 @@ export default function SpotlightModal({ participant, privacyMode, onClose }) {
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-4xl rounded-[2rem] overflow-hidden border-2 shadow-2xl p-6 sm:p-10"
+        className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-[2rem] border-2 shadow-2xl p-6 sm:p-10"
         style={{
           borderColor: `${faculty.theme.border}cc`,
           background: `linear-gradient(150deg, ${faculty.theme.gradientFrom} 0%, ${faculty.theme.gradientVia} 38%, #0F172A 100%)`,
@@ -85,14 +85,17 @@ export default function SpotlightModal({ participant, privacyMode, onClose }) {
                 <Briefcase className="w-4 h-4" />
                 <span>Prospek Kerja Utama</span>
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="space-y-2">
                 {faculty.prospects.map((job) => (
-                  <span
-                    key={job}
-                    className="px-3 py-1.5 rounded-xl bg-white/10 text-xs font-bold text-white"
+                  <div
+                    key={job.title}
+                    className="px-3 py-2 rounded-xl bg-white/[0.07] border border-white/10"
                   >
-                    {job}
-                  </span>
+                    <div className="text-xs font-bold text-white">{job.title}</div>
+                    <p className="mt-0.5 text-[11px] text-slate-300 leading-relaxed">
+                      {job.description}
+                    </p>
+                  </div>
                 ))}
               </div>
             </div>
