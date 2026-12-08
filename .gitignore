@@ -1,5 +1,6 @@
 node_modules
 dist
 .vercel
+.partykit
 .DS_Store
 *.local
